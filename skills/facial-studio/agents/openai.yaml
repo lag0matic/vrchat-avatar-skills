@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facial Studio"
+  short_description: "Check face landmarks and expression combinations"
+  default_prompt: "Use $facial-studio to check face landmarks and expression combinations."

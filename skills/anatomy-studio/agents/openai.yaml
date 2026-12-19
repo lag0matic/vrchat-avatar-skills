@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anatomy Studio"
+  short_description: "Inspect body sections, landmarks and proportion drift"
+  default_prompt: "Use $anatomy-studio to inspect body sections, landmarks and proportion drift."

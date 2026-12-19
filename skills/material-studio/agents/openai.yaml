@@ -1,0 +1,4 @@
+interface:
+  display_name: "Material Studio"
+  short_description: "Compare materials across six controlled lighting setups"
+  default_prompt: "Use $material-studio to compare materials across six controlled lighting setups."

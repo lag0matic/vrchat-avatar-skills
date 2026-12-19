@@ -1,0 +1,4 @@
+interface:
+  display_name: "Garment Studio"
+  short_description: "Build stitch paths and test clothing through poses"
+  default_prompt: "Use $garment-studio to build stitch paths and test clothing through poses."
